@@ -21,14 +21,13 @@ I’m transitioning into a full-time React Native Developer role and actively st
 
 **Currently Learning**
 - Flutter
-- Data Structures & Algorithms (Java)
 
 ---
 
 ## 💼 Experience
 
 **React Native Intern — Silversky Technology**  
-*5 months (Current)*  
+*6 months (Current)*  
 - Working on mobile application development using React Native  
 - Writing reusable components and maintaining clean code structure  
 - Collaborating with team members using Git-based workflows  
