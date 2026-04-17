@@ -11,13 +11,15 @@ I’m transitioning into a full-time React Native Developer role and actively st
 
 **Languages**
 - JavaScript, TypeScript
-- Java, C++
+- Java, Dart
 
 **Frameworks**
 - React Native
 
 **Tools**
-- Git, GitHub
+- Firebase
+- AWS
+- Git, GitHub, Gitlab
 
 **Currently Learning**
 - Flutter
@@ -26,8 +28,8 @@ I’m transitioning into a full-time React Native Developer role and actively st
 
 ## 💼 Experience
 
-**React Native Intern — Silversky Technology**  
-*6 months (Current)*  
+**React Native Developer — Silversky Technology**  
+*8 months (Current)*  
 - Working on mobile application development using React Native  
 - Writing reusable components and maintaining clean code structure  
 - Collaborating with team members using Git-based workflows  
@@ -37,7 +39,6 @@ I’m transitioning into a full-time React Native Developer role and actively st
 ## 📌 What I'm Focusing On
 
 - Building production-level React Native applications  
-- Preparing for a full-time React Native Developer role  
 - Strengthening problem-solving skills through DSA  
 
 ---
