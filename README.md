@@ -1,107 +1,130 @@
 # Hi, I'm Tarang Patel 👋
 
-React Native Developer with 8+ months of hands-on experience building production-oriented mobile applications.  
-Currently working at **Silversky Technology**, focusing on scalable architecture, reusable components, and maintainable codebases.
+**React Native Developer | TypeScript | Mobile Application Development**
 
-I specialize in **feature-based architecture**, strong TypeScript typing patterns, and building apps that are structured for long-term growth.
+I build mobile applications with **React Native and TypeScript**, focusing on clean architecture, reusable components, predictable state management, and practical engineering solutions.
 
----
-
-## 🚀 Core Expertise
-
-- Feature-based architecture design
-- Reusable & scalable component systems
-- Strong TypeScript typing patterns
-- API integration & data management
-- State management using Redux Toolkit & TanStack Query
-- Clean and maintainable code practices
-- Production-focused folder structure
-- Performance-conscious development
-- Git-based collaboration workflows
+I enjoy working on projects where I can understand the complete system — from UI and state management to data persistence, application architecture, and performance.
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 Featured Projects
+
+### [EquiSplit](https://github.com/tarangpatel03/equisplit)
+
+**Offline-first group expense tracker with smart debt settlement.**
+
+A React Native application for managing shared expenses, group balances, and settlements.
+
+- Multiple splitting methods — equal, exact, shares, and itemized
+- Smart debt simplification to minimize settlement transactions
+- Offline-first local storage with OP-SQLite
+- Spending analytics and category breakdowns
+- Redux Toolkit for predictable state management
+- Strict TypeScript architecture
+- Tested balance and settlement logic
+
+**Tech:** React Native · TypeScript · Redux Toolkit · OP-SQLite · React Navigation
+
+---
+
+### [CyberBoss](https://github.com/tarangpatel03/cyberboss)
+
+**IT-service booking and consultant communication platform.**
+
+A React Native mobile application for discovering IT services, booking consultants, scheduling workshops, and communicating around bookings.
+
+- IT-service discovery and booking
+- Consultant selection and scheduling
+- Workshop scheduling
+- Booking and workshop status flows
+- Client–consultant communication
+
+**Tech:** React Native
+
+---
+
+### [Nexora Import Sorter](https://github.com/tarangpatel03/nexora-import-sorter)
+
+**VS Code extension for organizing TypeScript and TSX imports.**
+
+A developer tool that automatically structures imports into predictable groups while supporting custom project aliases.
+
+- TypeScript and TSX support
+- Library, absolute, relative, side-effect, and type import grouping
+- Custom absolute aliases
+- Automatic sorting on save
+- Duplicate import detection and merging
+- Alphabetical named-import sorting
+- Default, named, namespace, and type import support
+
+**Tech:** TypeScript · VS Code Extension API
+
+---
+
+## 🛠️ Tech Stack
+
+### Mobile Development
+- React Native
+- React Navigation
 
 ### Languages
 - TypeScript
 - JavaScript
 
-### Mobile Development
-- React Native
-- React Navigation
+### State Management
 - Redux Toolkit
 - TanStack Query
+- React Hooks
+
+### Data & APIs
+- SQLite
+- OP-SQLite
+- Firebase
+- Firestore
+- REST APIs
 - Axios
 
-### Backend / Cloud Integration
-- Firebase
-- AWS
+### Mobile Services
+- Firebase Authentication
+- Firebase Cloud Messaging
+- Push Notifications
+- Permission Handling
 
-### Utilities & Tooling
+### Development Tools
 - Git
-- GitHub / GitLab
-- i18n (Localization)
-- Notifee (Push notifications)
+- GitHub
+- Android Studio
+- VS Code
+- Xcode
 
 ---
 
-## 💼 Experience
+## 📚 Currently Learning
 
-### React Native Developer — Silversky Technology
-**Duration:** 8+ months
-
-Responsibilities:
-- Developing mobile applications using React Native
-- Designing reusable and modular component structures
-- Implementing scalable feature-based architecture
-- Integrating REST APIs with structured data handling
-- Collaborating with team using Git workflows
-- Maintaining clean, readable, and maintainable code
+- Advanced React Native architecture
+- Mobile performance optimization
+- Native integration
+- Advanced TypeScript
+- Data Structures & Algorithms
+- System Design
+- Scalable application design
 
 ---
 
-## 📌 Current Focus
+## 🧠 Development Philosophy
 
-- Building production-level React Native applications
-- Strengthening architectural decision making
-- Improving problem-solving skills through DSA
-- Expanding portfolio with real-world projects
-
----
-
-## 📂 Featured Work (in progress)
-
-I am actively building personal projects to strengthen architecture skills:
-
-- Realtime Chat Application (scalable structure, real-time data handling)
-- Expense Tracker (clean architecture & state management patterns)
-
-More projects will be added regularly.
-
----
-
-## 📊 Development Principles
-
-- Write code for long-term maintainability
-- Prefer composition over complexity
-- Strong typing reduces runtime errors
-- Structure code for scalability from day one
-- Focus on readability and predictability
-
----
-
-## 🔗 Connect With Me
-
-LinkedIn  
-https://www.linkedin.com/in/tarang-patel-08246b28a
-
-LeetCode  
-https://leetcode.com/u/TarangPatel0
-
-GitHub  
-https://github.com/tarangpatel03
-
----
-
-Always learning, refining architecture skills, and building better mobile applications.
+```text
+Understand the problem
+        ↓
+Design the data flow
+        ↓
+Keep the architecture predictable
+        ↓
+Build reusable components
+        ↓
+Test important logic
+        ↓
+Measure and optimize
+        ↓
+Refactor when necessary
